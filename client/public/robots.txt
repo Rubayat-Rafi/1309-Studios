@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Keep transactional / private pages out of the index
+Disallow: /cart
+Disallow: /checkout
+Disallow: /account
+Disallow: /wishlist
+Disallow: /track-order
+
+Sitemap: https://1309studios.com/sitemap.xml
